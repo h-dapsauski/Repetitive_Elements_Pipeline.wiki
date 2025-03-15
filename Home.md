@@ -5,7 +5,7 @@ Hillary Dapsauski, Kimia Boreiri, and Joshua Melnick
 This wiki represents the initial design and proposed implementation for our COMP BIO pipeline project. 
 Here you will find all necessary background information, context, our proposed workflow, and our proposed timeline/schedule/individual responsibilities weekly. 
 
-Last Updated: 3/13/2025 
+Last Updated: 3/15/2025 
 
 
 ## Overview 
@@ -34,5 +34,24 @@ Last Updated: 3/13/2025
 
 ### Workflow 
 <img width="360" alt="Screenshot 2025-03-13 at 3 02 00 PM" src="https://github.com/user-attachments/assets/0fa4c5b2-204d-4e4c-9572-b8dd1dcd0a71" />
+
+The pipeline will automatically run through a series of programs. 
+1. Use "datasets downloads" to obtain the genomes, then unzip them
+2. Generate and insert motifs of length 100, 200, 300, 400, and 500 bp
+   - Generate versions of the genomes with the motifs inserted 2, 3, 4, and 5 times each
+   - Repeat multiple times to test consistency
+3. Feed each generated genome into ART to simulate short read assembly
+   - Obtain error models for 151 bp paired end reads
+   - Repeat 9 times, increasing simulated read depth from 10-100 by 10 each time
+4. Assemble reads with SPAdes and Unicycler
+5. Compare assemblies to original assembly
+
+### Task Importance
+
+1. Choose genome inputs based on phylum and GC content
+2. Choose simulation tool
+3. Create general wrapper for pipeline to flow through each tool, using genomes without repeats at first to make sure outputs correctly flow into inputs
+4. Determine where to insert motifs and whether motifs should be random or predetermined
+5. Troubleshoot and test pipeline
 
 ## Milestones 
