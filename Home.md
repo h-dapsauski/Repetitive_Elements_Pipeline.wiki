@@ -55,3 +55,6 @@ The pipeline will automatically run through a series of programs.
 5. Troubleshoot and test pipeline
 
 ## Milestones 
+
+<img width="471" alt="Screenshot 2025-03-15 at 3 04 41 PM" src="https://github.com/user-attachments/assets/d74cc7e4-bec4-47d9-aa25-7403961ad34f" />
+<img width="472" alt="Screenshot 2025-03-15 at 3 04 51 PM" src="https://github.com/user-attachments/assets/f20cfd49-86a8-4f43-996f-b09c852b34a1" />
