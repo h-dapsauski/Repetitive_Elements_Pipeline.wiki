@@ -5,7 +5,7 @@ Hillary Dapsauski, Kimia Boreiri, and Joshua Melnick
 This wiki represents the initial design and proposed implementation for our COMP BIO pipeline project. 
 Here you will find all necessary background information, context, our proposed workflow, and our proposed timeline/schedule/individual responsibilities weekly. 
 
-Last Updated: 3/17/2025 
+Last Updated: 3/23/2025 
 
 
 ## Overview 
@@ -35,36 +35,39 @@ This study aims to compare two widely used genome assemblers, SPAdes and Unicycl
 ## Goals 
 ### Goals: 
 
-- Develop pipeline instructions for easy reproducibility and modification 
-- Develop a pipeline that is applicable for any 4 unique bacterial genomes 
-- Develop a simulation algorithm which creates and introduces repetitive elements of varying length and repetitions into a genome 
-- Select the best, most applicable publicly available short-read simulator to generate short read sequence data for the simulated bacterial genomes 
-- Provide in-depth results and sequence assembly statistics for each simulated condition for each assembler 
-- Provide an in-depth analysis of which assembler performs best under which conditions 
+   - Develop pipeline instructions for easy reproducibility and modification 
+   - Develop a pipeline that is applicable for any 4 unique bacterial genomes 
+   - Develop a simulation algorithm which creates and introduces repetitive elements of varying length and repetitions into a genome 
+   - Select the best, most applicable publicly available short-read simulator to generate short read sequence data for the simulated bacterial genomes 
+   - Provide in-depth results and sequence assembly statistics for each simulated condition for each assembler 
+   - Provide an in-depth analysis of which assembler performs best under which conditions 
 
 ** Our overarching goal is to determine if SPAdes or Unicycler does better under each of the conditions, comparing what SPAdes and Unicycler produce from the simulated short-read sets to the “true” complete assembly. 
 
 ### Non-goals: 
-- Do not need to sequence whole bacterial genomes - using publicly available information from NCBI (see the 4 selected phylogenetically distinct complete genomes each with differing GC contents of 25%, 45%, 60%, and 75%.
-- Do not need to write/create a short-read simulator to generate short-read sequence data 
-- Do not need to write/create our own assembly software 
+   - Do not need to sequence whole bacterial genomes - using publicly available information from NCBI (see the 4 selected phylogenetically distinct complete genomes each with differing GC contents of 25%, 45%, 60%, and 75%.
+   - Do not need to write/create a short-read simulator to generate short-read sequence data 
+   - Do not need to write/create our own assembly software 
 
 
 ## Proposed Solution 
 
 ### Workflow 
-<img width="360" alt="Screenshot 2025-03-13 at 3 02 00 PM" src="https://github.com/user-attachments/assets/0fa4c5b2-204d-4e4c-9572-b8dd1dcd0a71" />
+<img width="403" alt="Screenshot 2025-03-23 at 6 55 31 PM" src="https://github.com/user-attachments/assets/76b3b0ab-68f4-420b-bd9a-55ccd320bb9d" />
+
 
 The pipeline will automatically run through a series of programs. 
 1. Use "datasets downloads" to obtain the genomes, then unzip them
-2. Generate and insert motifs of length 100, 200, 300, 400, and 500 bp
+2. Generate and insert motifs of lengths 100 and 500 bp
    - Generate versions of the genomes with the motifs inserted 2, 3, 4, and 5 times each
    - Repeat multiple times to test consistency
+   - ** If time permits, we will generate and insert motifs of lengths 200, 300, and 400 bp  
 3. Feed each generated genome into ART to simulate short read assembly
    - Obtain error models for 151 bp paired end reads
-   - Repeat 9 times, increasing simulated read depth from 10-100 by 10 each time
+   - Repeat twice, using a simulated read depth of 10 and 100 
+   - ** If time permits, we will repeat this 9 times increasing simulated read depth from 10-100 by 10 each time
 4. Assemble reads with SPAdes and Unicycler
-5. Compare assemblies to original assembly
+5. Compare assemblies to original assembly using QUAST, Mash, ANI, or other alignment tools   
 
 ### Task Importance
 
@@ -76,5 +79,6 @@ The pipeline will automatically run through a series of programs.
 
 ## Milestones 
 
-<img width="471" alt="Screenshot 2025-03-15 at 3 04 41 PM" src="https://github.com/user-attachments/assets/d74cc7e4-bec4-47d9-aa25-7403961ad34f" />
-<img width="472" alt="Screenshot 2025-03-15 at 3 04 51 PM" src="https://github.com/user-attachments/assets/f20cfd49-86a8-4f43-996f-b09c852b34a1" />
+<img width="573" alt="Screenshot 2025-03-23 at 7 17 11 PM" src="https://github.com/user-attachments/assets/9edce253-71d5-4836-bca1-b00d883c7628" />
+<img width="573" alt="Screenshot 2025-03-23 at 7 17 11 PM" src="https://github.com/user-attachments/assets/db2207d9-bbf8-4746-a1fb-3933813aa88a" />
+
