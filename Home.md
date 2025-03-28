@@ -79,6 +79,8 @@ The pipeline will automatically run through a series of programs.
 
 ## Milestones 
 
-<img width="573" alt="Screenshot 2025-03-23 at 7 17 11 PM" src="https://github.com/user-attachments/assets/9edce253-71d5-4836-bca1-b00d883c7628" />
-<img width="573" alt="Screenshot 2025-03-23 at 7 17 11 PM" src="https://github.com/user-attachments/assets/db2207d9-bbf8-4746-a1fb-3933813aa88a" />
+<img width="477" alt="Screenshot 2025-03-28 at 2 19 18 PM" src="https://github.com/user-attachments/assets/ae54c103-519a-4c95-98cb-f548381d9bf9" />
+
+<img width="471" alt="Screenshot 2025-03-28 at 2 20 25 PM" src="https://github.com/user-attachments/assets/2c3166a2-ed7b-458d-9c34-04e5e9f91968" />
+
 
