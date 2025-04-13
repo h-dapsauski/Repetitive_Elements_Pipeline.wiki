@@ -5,7 +5,7 @@ Hillary Dapsauski, Kimia Boreiri, and Joshua Melnick
 This wiki represents the initial design and proposed implementation for our COMP BIO pipeline project. 
 Here you will find all necessary background information, context, our proposed workflow, and our proposed timeline/schedule/individual responsibilities weekly. 
 
-Last Updated: 4/7/2025 
+Last Updated: 4/13/2025 
 
 
 ## Overview 
@@ -80,9 +80,7 @@ The pipeline will automatically run through a series of programs.
 ## Milestones 
 
 <img width="470" alt="Screenshot 2025-04-07 at 4 28 12 PM" src="https://github.com/user-attachments/assets/a639e540-9409-4657-b166-16b0d508e1ff" />
-<img width="470" alt="Screenshot 2025-04-07 at 4 30 07 PM" src="https://github.com/user-attachments/assets/983c6ebc-93cc-4271-aaa9-6b21b7b54cb6" />
-
-
+<img width="470" alt="Screenshot 2025-04-13 at 11 38 42 AM" src="https://github.com/user-attachments/assets/e257404c-df98-48b1-8440-a153998575b5" />
 
 
 
