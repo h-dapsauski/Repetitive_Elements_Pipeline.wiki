@@ -5,7 +5,7 @@ Hillary Dapsauski, Kimia Boreiri, and Joshua Melnick
 This wiki represents the initial design and proposed implementation for our COMP BIO pipeline project. 
 Here you will find all necessary background information, context, our proposed workflow, and our proposed timeline/schedule/individual responsibilities weekly. 
 
-Last Updated: 4/13/2025 
+Last Updated: 4/29/2025 
 
 
 ## Overview 
@@ -53,7 +53,8 @@ This study aims to compare two widely used genome assemblers, SPAdes and Unicycl
 ## Proposed Solution 
 
 ### Workflow 
-<img width="403" alt="Screenshot 2025-03-23 at 6 55 31 PM" src="https://github.com/user-attachments/assets/76b3b0ab-68f4-420b-bd9a-55ccd320bb9d" />
+![image](https://github.com/user-attachments/assets/acd4b284-c346-4233-86bc-7bfdd7d50084)
+
 
 
 The pipeline will automatically run through a series of programs. 
